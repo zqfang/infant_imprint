@@ -26,7 +26,6 @@ Single-cell analysis code for the manuscript:
 | [`parse-seq/`](parse-seq) | Nasal scRNA-seq (Parse Evercode), infants | Cell–cell communication (CellChat, NicheNet) |
 | [`multiome/`](multiome) | Published PBMC RNA + ATAC multiome from infants, Wimmers *et al.* 2023 | Monocyte states, peak calling, transcription factor motif activity |
 
-This repository covers the single-cell analyses only. NULISA-seq, CyTOF and antibody analyses are not included.
 
 ## Notebooks
 
@@ -118,19 +117,3 @@ Pseudobulk fold changes are the unshrunken estimates from `DESeq2::results()`. `
 
 Notebooks `5`–`7` in `scRNA-seq/` and `05b` in `multiome/` need an NVIDIA GPU. The multiome object is over 50 GB, so `multiome/00` and `01` need a high-memory machine.
 
-## Before you run
-
-These notebooks are the analysis record for the manuscript, not a packaged pipeline.
-
-- **Paths:** file paths are relative to the original project folders, and a few are absolute (for example `PROJ` in `multiome/00` and `macs2.path` in `multiome/01` and `07`). Update them for your system.
-- **Intermediate files:** some inputs were made by steps that are not in this repository, including the `p408` object, the Leiden labels loaded in `1.2`, the infant pseudobulk counts (`srt_p252_infant_flu_pseudo_bulk.rds`), the annotated nasal object (`nasal_seurat.rds`) and the reference monocyte dataset used in `05b`.
-- **Cell order:** some notebooks include exploratory cells that were run out of order, notably `scRNA-seq/7`. The final monocyte annotation from that notebook is `mono14_c9c11_annotated_c3split.h5ad`.
-- **Notebook names:** text inside some notebooks refers to other notebooks by their original file names.
-
-## Citation
-
-If you use this code, please cite the manuscript above. The reference will be updated on publication.
-
-## Contact
-
-Please open a GitHub issue with questions about the code.
