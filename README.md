@@ -1,5 +1,10 @@
 # Baseline immune architecture in early life shapes antiviral immunity to influenza
 
+![summary](./aeh3164-03-fig0-summary-biorender.jpeg)
+
+
+
+
 Single-cell analysis code for the manuscript:
 
 > **Baseline immune architecture in early life shapes antiviral immunity to influenza**
@@ -7,6 +12,10 @@ Single-cell analysis code for the manuscript:
 > Yupeng Feng†, Zhuoqing Fang†, Allison R. Burrell, Daniel C. Payne, Sara Spranger, Andrea N. Loes, Huibin Lv, Yanli Wang, Brendon White, Nathaniel I. Bloom, Mengyun Hu, Zuolin Cheng, Xuhuai Ji, Jessica Traenkner, Matthew D. Pauly, Ruchir Rastogi, Meredith J. Shephard, Florian Wimmers, Vasanthi Avadhanula, Pedro A. Piedra, Holden T. Maecker, Nicholas C. Wu, Anice C. Lowen, Jesse D. Bloom, Seema S. Lakdawala, Nadine Rouphael, Mary A. Staat, Bali Pulendran\*
 >
 > † Equal contribution. \* Corresponding author.
+
+
+
+
 
 
 ## Contents
